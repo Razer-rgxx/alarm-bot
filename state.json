@@ -39,7 +39,7 @@
       "created": "2026-11-16T00:23:04.316241+09:00",
       "events": {},
       "fails": 0,
-      "posts_checked": "2026-12-19T22:12:25.211070+09:00",
+      "posts_checked": "2026-12-20T02:42:43.526535+09:00",
       "seen_live": [],
       "seen_posts": [
         "Ugkx1G-3rj-sMloye7zz9fgHKkJ2x4Kijmxn",
@@ -62,7 +62,7 @@
       "created": "2026-11-16T00:23:04.316257+09:00",
       "events": {},
       "fails": 0,
-      "posts_checked": "2026-12-19T22:12:26.020044+09:00",
+      "posts_checked": "2026-12-20T02:42:44.437328+09:00",
       "seen_live": [],
       "seen_posts": [
         "Ugkxm8ibhF0Z2fL_lgaNCFVJSC_jGBRt0bHe",
@@ -93,7 +93,7 @@
       "created": "2026-11-16T00:23:04.316261+09:00",
       "events": {},
       "fails": 0,
-      "posts_checked": "2026-12-19T22:12:26.604040+09:00",
+      "posts_checked": "2026-12-20T02:42:44.939260+09:00",
       "seen_live": [],
       "seen_posts": [
         "UgkxfT5j_QJaJxTMGSanwax_ETKDtasAKzBG",
@@ -125,7 +125,7 @@
       "remind_before_minutes": 30,
       "created": "2026-11-16T00:23:04.316265+09:00",
       "events": {},
-      "fails": 0,
+      "fails": 1,
       "posts_checked": "2026-12-19T22:12:27.251398+09:00",
       "seen_live": [],
       "seen_posts": [
