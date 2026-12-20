@@ -12,7 +12,7 @@
       "check_every_hours": 12,
       "remind_before_minutes": 30,
       "created": "2026-11-15T23:32:55.465386+09:00",
-      "last_checked": "2026-12-20T05:36:27.107832+09:00",
+      "last_checked": "2026-12-20T17:39:10.964616+09:00",
       "events": {
         "c0a82f3e2a6f": {
           "title": "Pokémon Champions Celebration 이벤트 레이드 (1성 및 3성)",
@@ -38,7 +38,7 @@
       "created": "2026-11-16T00:23:04.316241+09:00",
       "events": {},
       "fails": 0,
-      "posts_checked": "2026-12-20T11:22:18.261959+09:00",
+      "posts_checked": "2026-12-20T17:39:31.362251+09:00",
       "seen_live": [],
       "seen_posts": [
         "Ugkx1G-3rj-sMloye7zz9fgHKkJ2x4Kijmxn",
@@ -60,7 +60,7 @@
       "remind_before_minutes": 30,
       "created": "2026-11-16T00:23:04.316257+09:00",
       "events": {},
-      "fails": 0,
+      "fails": 1,
       "posts_checked": "2026-12-20T11:22:19.044064+09:00",
       "seen_live": [],
       "seen_posts": [
@@ -92,7 +92,7 @@
       "created": "2026-11-16T00:23:04.316261+09:00",
       "events": {},
       "fails": 0,
-      "posts_checked": "2026-12-20T11:22:19.472237+09:00",
+      "posts_checked": "2026-12-20T17:39:32.364952+09:00",
       "seen_live": [],
       "seen_posts": [
         "UgkxfT5j_QJaJxTMGSanwax_ETKDtasAKzBG",
@@ -125,7 +125,7 @@
       "created": "2026-11-16T00:23:04.316265+09:00",
       "events": {},
       "fails": 0,
-      "posts_checked": "2026-12-20T11:22:20.138264+09:00",
+      "posts_checked": "2026-12-20T17:39:32.923788+09:00",
       "seen_live": [],
       "seen_posts": [
         "UgkxLQcGNpRaz3LptBXSQozpSKs3CQ3GvYXh",
