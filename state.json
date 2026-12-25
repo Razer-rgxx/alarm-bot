@@ -12,7 +12,7 @@
       "check_every_hours": 12,
       "remind_before_minutes": 30,
       "created": "2026-11-15T23:32:55.465386+09:00",
-      "last_checked": "2026-12-24T20:21:51.293801+09:00",
+      "last_checked": "2026-12-25T11:46:28.853702+09:00",
       "events": {
         "c0a82f3e2a6f": {
           "title": "Pokémon Champions Celebration 이벤트 레이드 (1성 및 3성)",
@@ -21,8 +21,7 @@
           "found_at": "2026-12-14T14:33:13.201383+09:00",
           "reminded": true
         }
-      },
-      "last_error": "Gemini 오류 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+      }
     },
     {
       "id": 4,
@@ -39,7 +38,7 @@
       "created": "2026-11-16T00:23:04.316241+09:00",
       "events": {},
       "fails": 0,
-      "posts_checked": "2026-12-25T07:38:13.078881+09:00",
+      "posts_checked": "2026-12-25T11:47:22.251336+09:00",
       "seen_live": [],
       "seen_posts": [
         "Ugkx1G-3rj-sMloye7zz9fgHKkJ2x4Kijmxn",
@@ -62,7 +61,7 @@
       "created": "2026-11-16T00:23:04.316257+09:00",
       "events": {},
       "fails": 0,
-      "posts_checked": "2026-12-25T07:38:13.925189+09:00",
+      "posts_checked": "2026-12-25T11:47:22.953538+09:00",
       "seen_live": [],
       "seen_posts": [
         "Ugkxm8ibhF0Z2fL_lgaNCFVJSC_jGBRt0bHe",
@@ -93,7 +92,7 @@
       "created": "2026-11-16T00:23:04.316261+09:00",
       "events": {},
       "fails": 0,
-      "posts_checked": "2026-12-25T07:38:14.446235+09:00",
+      "posts_checked": "2026-12-25T11:47:23.427007+09:00",
       "seen_live": [],
       "seen_posts": [
         "UgkxfT5j_QJaJxTMGSanwax_ETKDtasAKzBG",
@@ -126,7 +125,7 @@
       "created": "2026-11-16T00:23:04.316265+09:00",
       "events": {},
       "fails": 0,
-      "posts_checked": "2026-12-25T07:38:15.252256+09:00",
+      "posts_checked": "2026-12-25T11:47:24.146681+09:00",
       "seen_live": [],
       "seen_posts": [
         "UgkxLQcGNpRaz3LptBXSQozpSKs3CQ3GvYXh",
