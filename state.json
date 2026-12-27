@@ -1,6 +1,6 @@
 {
-  "last_message_id": "1586302080237178942",
-  "next_id": 8,
+  "last_message_id": "1586568944460763167",
+  "next_id": 12,
   "watches": [
     {
       "id": 3,
@@ -38,7 +38,7 @@
       "created": "2026-11-16T00:23:04.316241+09:00",
       "events": {},
       "fails": 0,
-      "posts_checked": "2026-12-27T08:02:19.345441+09:00",
+      "posts_checked": "2026-12-27T11:28:00.121097+09:00",
       "seen_live": [],
       "seen_posts": [
         "Ugkx1G-3rj-sMloye7zz9fgHKkJ2x4Kijmxn",
@@ -61,7 +61,7 @@
       "created": "2026-11-16T00:23:04.316257+09:00",
       "events": {},
       "fails": 0,
-      "posts_checked": "2026-12-27T08:02:20.121788+09:00",
+      "posts_checked": "2026-12-27T11:28:00.726124+09:00",
       "seen_live": [],
       "seen_posts": [
         "Ugkxm8ibhF0Z2fL_lgaNCFVJSC_jGBRt0bHe",
@@ -92,7 +92,7 @@
       "created": "2026-11-16T00:23:04.316261+09:00",
       "events": {},
       "fails": 0,
-      "posts_checked": "2026-12-27T08:02:20.546659+09:00",
+      "posts_checked": "2026-12-27T11:28:01.585300+09:00",
       "seen_live": [],
       "seen_posts": [
         "UgkxfT5j_QJaJxTMGSanwax_ETKDtasAKzBG",
@@ -125,7 +125,7 @@
       "created": "2026-11-16T00:23:04.316265+09:00",
       "events": {},
       "fails": 0,
-      "posts_checked": "2026-12-27T08:02:21.218339+09:00",
+      "posts_checked": "2026-12-27T11:28:02.220205+09:00",
       "seen_live": [],
       "seen_posts": [
         "UgkxLQcGNpRaz3LptBXSQozpSKs3CQ3GvYXh",
@@ -139,6 +139,115 @@
         "UgkxnVQ-RWOfMIz5Oe5Z1s3RwskUnDKMPk16",
         "UgkxBUvKJOu8nXopvdXSrKh1SZtzs4uPglTF",
         "UgkxqJjrPArzCdLa-9BSgVrtmhuApQ8io6sv"
+      ],
+      "initialized": true
+    },
+    {
+      "id": 8,
+      "type": "youtube",
+      "request": "@코마 @조밈 @구릉다 @케비지떡 시참 알려줘",
+      "title": "코마 방송",
+      "channel": "코마",
+      "keywords": [
+        "시참",
+        "시청자 참여",
+        "시청자참여"
+      ],
+      "remind_before_minutes": 30,
+      "created": "2026-12-27T11:27:59.901778+09:00",
+      "events": {},
+      "fails": 1
+    },
+    {
+      "id": 9,
+      "type": "youtube",
+      "request": "@코마 @조밈 @구릉다 @케비지떡 시참 알려줘",
+      "title": "조밈 방송",
+      "channel": "조밈",
+      "keywords": [
+        "시참",
+        "시청자 참여",
+        "시청자참여"
+      ],
+      "remind_before_minutes": 30,
+      "created": "2026-12-27T11:27:59.901795+09:00",
+      "events": {},
+      "fails": 0,
+      "posts_checked": "2026-12-27T11:28:03.172272+09:00",
+      "seen_live": [],
+      "seen_posts": [
+        "Ugkxm8ibhF0Z2fL_lgaNCFVJSC_jGBRt0bHe",
+        "UgkxM7Rszw2hH18PF6qvH5Fb_y8TwYIvtzr9",
+        "UgkxHguEvT6RHmGf18GLiAS5EFTuCM1r3Mtm",
+        "UgkxiCdgj53zLcgRnS0ULF83ynXKRKRThjPq",
+        "UgkxcLBXoo2NUKrB8sVUz3SJ8YR9XuqbSBpy",
+        "UgkxmzrPmDQg91YeZMgLu7ExdViTYiZTQC2u",
+        "UgkxS9cHyFaD6ErNt-D5yFfpLL0G3XlLfI7R",
+        "Ugkx8kjGFMj42vr_vV4wDsW7wUmZC0hbm_9g",
+        "UgkxOT3iWITCtzla3brZIoBlBHgHld70X06r",
+        "UgkxNurkXm_5PBO8FrYyHiwa5VxW-H316uvx"
+      ],
+      "initialized": true
+    },
+    {
+      "id": 10,
+      "type": "youtube",
+      "request": "@코마 @조밈 @구릉다 @케비지떡 시참 알려줘",
+      "title": "구릉다 방송",
+      "channel": "구릉다",
+      "keywords": [
+        "시참",
+        "시청자 참여",
+        "시청자참여"
+      ],
+      "remind_before_minutes": 30,
+      "created": "2026-12-27T11:27:59.901800+09:00",
+      "events": {},
+      "fails": 0,
+      "posts_checked": "2026-12-27T11:28:03.509804+09:00",
+      "seen_live": [],
+      "seen_posts": [
+        "UgkxwXnON7kYww0Sf_ek0Ueck8R-g_HKA_aJ",
+        "Ugkxgm2Y7ApB68Qc7vpR_GsoyEUFkpG8UWYw",
+        "UgkxfT5j_QJaJxTMGSanwax_ETKDtasAKzBG",
+        "UgkxSMjOQ1d9JrqCF8VqD_j986Wh1-MyY0XB",
+        "UgkxbGE8JXxwk_PFbgLhwxmYanLvKUYu-Fwv",
+        "UgkxXi9F599LB8Qg27qcTPPFitCSr-CwJUbd",
+        "UgkxvHuWSmHhQM0IP_oSXZ623PwxlR-lwa93",
+        "Ugkxnellz2aIq36J0f5_bUfDUvzL5xZgdOGI",
+        "UgkxnZx3sbuAs2bVIQc59plT1Lu8O_6PTaYZ",
+        "UgkxRbJ3q5qmSJlzle1FKGvtl0SFxekkSkH2"
+      ],
+      "initialized": true
+    },
+    {
+      "id": 11,
+      "type": "youtube",
+      "request": "@코마 @조밈 @구릉다 @케비지떡 시참 알려줘",
+      "title": "케비지떡 방송",
+      "channel": "케비지떡",
+      "keywords": [
+        "시참",
+        "시청자 참여",
+        "시청자참여"
+      ],
+      "remind_before_minutes": 30,
+      "created": "2026-12-27T11:27:59.901803+09:00",
+      "events": {},
+      "fails": 0,
+      "posts_checked": "2026-12-27T11:28:03.984541+09:00",
+      "seen_live": [],
+      "seen_posts": [
+        "UgkxqJjrPArzCdLa-9BSgVrtmhuApQ8io6sv",
+        "UgkxLQcGNpRaz3LptBXSQozpSKs3CQ3GvYXh",
+        "UgkxoSM7dUk3m63WEPEBgvfF3yjj_eGZ4jPb",
+        "Ugkx32tXNAAFRLjHhd60i9L8mrDfJS_mnHGG",
+        "UgkxFqmBtFyFW-loPsZy1H2sq5fYPz4LNoBB",
+        "UgkxwO8Jl8dD0FUnue3Q_-YvJMIVMWYIT3ig",
+        "UgkxcS7G9ogWXylwetqAg1n4Qm1d9KtgyvPe",
+        "Ugkxeqgk14UARCORbi7VozBaHz6wkk2iYqXb",
+        "UgkxnVQ-RWOfMIz5Oe5Z1s3RwskUnDKMPk16",
+        "UgkxBUvKJOu8nXopvdXSrKh1SZtzs4uPglTF"
       ],
       "initialized": true
     }
