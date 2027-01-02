@@ -12,7 +12,7 @@
       "check_every_hours": 12,
       "remind_before_minutes": 30,
       "created": "2026-11-15T23:32:55.465386+09:00",
-      "last_checked": "2027-01-02T01:37:42.052112+09:00",
+      "last_checked": "2027-01-02T19:03:16.678964+09:00",
       "events": {
         "c0a82f3e2a6f": {
           "title": "Pokémon Champions Celebration 이벤트 레이드 (1성 및 3성)",
@@ -38,7 +38,7 @@
       "created": "2026-11-16T00:23:04.316241+09:00",
       "events": {},
       "fails": 0,
-      "posts_checked": "2027-01-02T11:52:36.115362+09:00",
+      "posts_checked": "2027-01-02T19:04:04.693754+09:00",
       "seen_live": [],
       "seen_posts": [
         "Ugkx1G-3rj-sMloye7zz9fgHKkJ2x4Kijmxn",
@@ -61,7 +61,7 @@
       "created": "2026-11-16T00:23:04.316257+09:00",
       "events": {},
       "fails": 0,
-      "posts_checked": "2027-01-02T11:52:36.921147+09:00",
+      "posts_checked": "2027-01-02T19:04:05.388788+09:00",
       "seen_live": [],
       "seen_posts": [
         "Ugkxm8ibhF0Z2fL_lgaNCFVJSC_jGBRt0bHe",
@@ -92,7 +92,7 @@
       "created": "2026-11-16T00:23:04.316261+09:00",
       "events": {},
       "fails": 0,
-      "posts_checked": "2027-01-02T11:52:37.294061+09:00",
+      "posts_checked": "2027-01-02T19:04:05.829458+09:00",
       "seen_live": [],
       "seen_posts": [
         "UgkxfT5j_QJaJxTMGSanwax_ETKDtasAKzBG",
@@ -125,7 +125,7 @@
       "created": "2026-11-16T00:23:04.316265+09:00",
       "events": {},
       "fails": 0,
-      "posts_checked": "2027-01-02T11:52:37.835240+09:00",
+      "posts_checked": "2027-01-02T19:04:06.494178+09:00",
       "seen_live": [],
       "seen_posts": [
         "UgkxLQcGNpRaz3LptBXSQozpSKs3CQ3GvYXh",
@@ -158,7 +158,7 @@
       "created": "2026-12-27T11:27:59.901778+09:00",
       "events": {},
       "fails": 0,
-      "posts_checked": "2027-01-02T11:52:38.288806+09:00",
+      "posts_checked": "2027-01-02T19:04:06.922982+09:00",
       "seen_live": [],
       "seen_posts": [
         "Ugkx1G-3rj-sMloye7zz9fgHKkJ2x4Kijmxn",
@@ -181,7 +181,7 @@
       "created": "2026-12-27T11:27:59.901795+09:00",
       "events": {},
       "fails": 0,
-      "posts_checked": "2027-01-02T11:52:38.823735+09:00",
+      "posts_checked": "2027-01-02T19:04:07.553565+09:00",
       "seen_live": [],
       "seen_posts": [
         "Ugkxm8ibhF0Z2fL_lgaNCFVJSC_jGBRt0bHe",
@@ -212,7 +212,7 @@
       "created": "2026-12-27T11:27:59.901800+09:00",
       "events": {},
       "fails": 0,
-      "posts_checked": "2027-01-02T11:52:39.188104+09:00",
+      "posts_checked": "2027-01-02T19:04:07.912105+09:00",
       "seen_live": [],
       "seen_posts": [
         "UgkxwXnON7kYww0Sf_ek0Ueck8R-g_HKA_aJ",
@@ -242,7 +242,7 @@
       "remind_before_minutes": 30,
       "created": "2026-12-27T11:27:59.901803+09:00",
       "events": {},
-      "fails": 0,
+      "fails": 1,
       "posts_checked": "2027-01-02T11:52:39.619437+09:00",
       "seen_live": [],
       "seen_posts": [
